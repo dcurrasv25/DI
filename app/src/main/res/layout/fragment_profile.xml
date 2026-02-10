@@ -20,7 +20,7 @@
         android:id="@+id/tvTitle"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="Aula+ (Home)"
+        android:text="Aula+ (Perfil)"
         android:textColor="?attr/colorOnBackground"
         android:textSize="24sp"
         android:textStyle="bold"
