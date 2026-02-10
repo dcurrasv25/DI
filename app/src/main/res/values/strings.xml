@@ -3,4 +3,10 @@
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="aula_home">Aula+ (Home)</string>
+    <string name="mi_perfil">Mi Perfil</string>
+    <string name="string_mi_perfil">string/mi_perfil</string>
+    <string name="aula_perfil">Aula+ (Perfil)</string>
+    <string name="nombre_de_usuario">Nombre de usuario</string>
+    <string name="cerrar_sesi_n">Cerrar sesión</string>
+    <string name="dark_mode">🌙</string>
 </resources>
